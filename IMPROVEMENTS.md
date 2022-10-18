@@ -11,4 +11,4 @@
 
 ### Runtime i/o debugging
 * Click step and see keys of ingoing and outgoing ctx, and allow expanding them.
-![image](https://user-images.githubusercontent.com/10406/196372990-0a840b9b-8bc7-4518-9b6a-bf091a42a890.png)
+![image](https://user-images.githubusercontent.com/10406/196373151-0236afda-9d91-492e-9b60-993bf8a8403f.png)
