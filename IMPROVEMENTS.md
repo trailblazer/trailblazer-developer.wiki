@@ -12,3 +12,11 @@
 ### Runtime i/o debugging
 * Click step and see keys of ingoing and outgoing ctx, and allow expanding them.
 ![image](https://user-images.githubusercontent.com/10406/196373151-0236afda-9d91-492e-9b60-993bf8a8403f.png)
+
+## Circuit rendering
+
+### shorten long task names
+
+For example, an `Each` task doesn't look nice, yet.
+
+![image](https://user-images.githubusercontent.com/10406/196880984-259695f4-7f83-4935-aa94-7be8ab978fa3.png)
