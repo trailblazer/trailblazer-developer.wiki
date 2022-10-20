@@ -13,6 +13,12 @@
 * Click step and see keys of ingoing and outgoing ctx, and allow expanding them.
 ![image](https://user-images.githubusercontent.com/10406/196373151-0236afda-9d91-492e-9b60-993bf8a8403f.png)
 
+## Runtime trace
+
+### Expand/collapse sections/activities
+![image](https://user-images.githubusercontent.com/10406/196889651-05f1aa9e-2396-40bd-97e9-abb6e47f5cf2.png)
+
+
 ## Circuit rendering
 
 ### shorten long task names
